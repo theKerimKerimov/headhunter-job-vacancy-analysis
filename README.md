@@ -20,7 +20,7 @@ SQL-анализ и визуализация данных о вакансиях 
 ├── notebooks/
 │   └── headhunter_vacancy_analysis.ipynb   # основной ноутбук с анализом
 ├── requirements.txt                        # зависимости Python
-├── .env.example                            # шаблон параметров подключения к БД
+├── .env.example                            # пример параметров подключения к БД
 ├── .gitignore
 └── LICENSE
 ```
@@ -62,7 +62,7 @@ pip install -r requirements.txt
 
 ### 3. Настроить подключение к базе данных
 
-Скопируйте шаблон и заполните параметры (файл `.env` — в **корне** репозитория):
+Скопируйте `.env.example` в `.env` и заполните параметры (файл `.env` — в **корне** репозитория):
 
 ```bash
 copy .env.example .env       # Windows
