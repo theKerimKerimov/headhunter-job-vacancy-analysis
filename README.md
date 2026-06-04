@@ -6,6 +6,8 @@ SQL-анализ и визуализация данных о вакансиях 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14+-336791)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
 
+📓 [Открыть ноутбук (nbviewer)](https://nbviewer.org/github/theKerimKerimov/headhunter-job-vacancy-analysis/blob/main/notebooks/headhunter_vacancy_analysis.ipynb)
+
 ## О проекте
 
 Проект исследует рынок вакансий HeadHunter: распределение по регионам и отраслям, требования к навыкам, зарплатные вилки и активность работодателей. Включает дополнительный блок по влиянию опыта и региона на уровень зарплаты.
@@ -15,9 +17,11 @@ SQL-анализ и визуализация данных о вакансиях 
 ## Структура репозитория
 
 ```
-├── Анализ_вакансий_из_HeadHunter.ipynb   # основной ноутбук с анализом
-├── requirements.txt                       # зависимости Python
-├── .env.example                           # шаблон параметров подключения к БД
+├── notebooks/
+│   └── headhunter_vacancy_analysis.ipynb   # основной ноутбук с анализом
+├── requirements.txt                        # зависимости Python
+├── .env.example                            # шаблон параметров подключения к БД
+├── .gitignore
 └── LICENSE
 ```
 
@@ -58,7 +62,7 @@ pip install -r requirements.txt
 
 ### 3. Настроить подключение к базе данных
 
-Скопируйте шаблон и заполните параметры:
+Скопируйте шаблон и заполните параметры (файл `.env` — в **корне** репозитория):
 
 ```bash
 copy .env.example .env       # Windows
@@ -80,7 +84,7 @@ copy .env.example .env       # Windows
 ### 4. Запустить ноутбук
 
 ```bash
-jupyter notebook Анализ_вакансий_из_HeadHunter.ipynb
+jupyter notebook notebooks/headhunter_vacancy_analysis.ipynb
 ```
 
 ## Ключевые результаты
@@ -92,7 +96,7 @@ jupyter notebook Анализ_вакансий_из_HeadHunter.ipynb
 
 ## Автор
 
-Karim — 2026
+Kerim Kerimov — 2026
 
 ## Лицензия
 
